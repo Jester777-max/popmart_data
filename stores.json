@@ -930,9 +930,9 @@
   "countries_base": 29,
   "baseline_review": {
     "needed": true,
-    "detected_on": "2026-10-28",
-    "headline": "泡泡玛特三季报“暴雷”，但符合“最悲观预期”，华尔街怎么看？",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44OU9jdWFWQWpNbDZFdC00YlVESTlmZnRFWUlaNElPLXZoSndXQU8zZjJsUGpkN29Wa29NSmZCUnZxMkNhS3NOQzhudUVFMEtRVmhJ?oc=5",
+    "detected_on": "2026-11-26",
+    "headline": "业绩大增 30%，名创优品引领潮玩行业",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xR3Itb1Zjc1FkT3lYWVNpbjN3S1dOZnduSzdCdHRVNVRYc0FtUmRZeENQNEgyMEJPNnk5a1JUTkV1Z0lCQ2MzTUkzeDA2S3c?oc=5",
     "detected_overseas_total": null,
     "note": "检测到疑似新财报，请人工校准基线（world 各国值 / overseas_total_base）。未能提取到可信的海外门店总数"
   }

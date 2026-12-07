@@ -890,6 +890,17 @@
       ],
       "us_loc": [],
       "overseas_loc": []
+    },
+    {
+      "month": "2026-12",
+      "china": 1,
+      "overseas": 0,
+      "us": 0,
+      "china_loc": [
+        "北京"
+      ],
+      "us_loc": [],
+      "overseas_loc": []
     }
   ],
   "world_base": {
@@ -930,9 +941,9 @@
   "countries_base": 29,
   "baseline_review": {
     "needed": true,
-    "detected_on": "2026-11-26",
-    "headline": "业绩大增 30%，名创优品引领潮玩行业",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xR3Itb1Zjc1FkT3lYWVNpbjN3S1dOZnduSzdCdHRVNVRYc0FtUmRZeENQNEgyMEJPNnk5a1JUTkV1Z0lCQ2MzTUkzeDA2S3c?oc=5",
+    "detected_on": "2026-11-24",
+    "headline": "财报解读｜泡泡玛特三季度收益同比降45%至50%，高管说法来了",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtNV9BS0RTcXdIczE3Y0NvN2oyRmtETllPY0h3UVI5eTA4SnI5ZE5reElTRXhZSm9RZVZuV25QRTh3V1RVc3ZHa1VpMmRhcGI1OWxv?oc=5",
     "detected_overseas_total": null,
     "note": "检测到疑似新财报，请人工校准基线（world 各国值 / overseas_total_base）。未能提取到可信的海外门店总数"
   }

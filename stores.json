@@ -941,9 +941,9 @@
   "countries_base": 29,
   "baseline_review": {
     "needed": true,
-    "detected_on": "2026-11-24",
-    "headline": "财报解读｜泡泡玛特三季度收益同比降45%至50%，高管说法来了",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtNV9BS0RTcXdIczE3Y0NvN2oyRmtETllPY0h3UVI5eTA4SnI5ZE5reElTRXhZSm9RZVZuV25QRTh3V1RVc3ZHa1VpMmRhcGI1OWxv?oc=5",
+    "detected_on": "2026-12-13",
+    "headline": "课代表来啦！泡泡玛特2024年度业绩发布会要点速览",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RM2RydzUyRTczOTZYcW1LY3BMOF85X3RrZDdBcko2MUZVX2NBYmozT3hiR3JHZ09DUW5uV1Y4anFXSDYtSk9FUGVMd0V3WTkycWtMajZn?oc=5",
     "detected_overseas_total": null,
     "note": "检测到疑似新财报，请人工校准基线（world 各国值 / overseas_total_base）。未能提取到可信的海外门店总数"
   }

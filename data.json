@@ -1,36 +1,226 @@
 {
-  "generated": "2026-12-07T09:17:25+00:00",
+  "generated": "2026-12-14T15:06:13+00:00",
   "note": "fetched",
   "updates": [
     {
       "cat": "other",
       "lead": false,
       "region": "china",
-      "d": "2026-12-07",
-      "title": "7000万买下47家模型店，玩具渠道商开始反向扫货？",
-      "text": "7000万买下47家模型店，玩具渠道商开始反向扫货？",
-      "source": "母婴行业观察",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kcXJvbTdfSlRUcF9OQUhlV2ZzLUpFdDl0d1ZiS3hqMmV6bklaV2I4anlFdVE3d2FRQ3pWNFdoM2xHaHhmU0JDOHhGSzBSdnNaZHc?oc=5"
+      "d": "2026-12-14",
+      "title": "泡泡玛特：12月14日购回28万股，总额港元3900.03万元",
+      "text": "泡泡玛特：12月14日购回28万股，总额港元3900.03万元",
+      "source": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TSzhZTnI0WWk3ZjJlcWVkcTlBWUlvakxMdWFBcVFobW03VGdPei03WkhVVnhjdEluSnptcEdRaTB6NmtsVVU0b184dUlCQlNWaW00?oc=5"
+    },
+    {
+      "cat": "store",
+      "lead": true,
+      "region": "overseas",
+      "d": "2026-12-14",
+      "title": "泡泡玛特盘中涨超5% 美国首家全球旗舰店即将开业_7x24快讯_新浪财经",
+      "text": "泡泡玛特盘中涨超5% 美国首家全球旗舰店即将开业_7x24快讯_新浪财经",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OLTlfZXlfMU10U1FHS1BZMU92aXFUOW1wLWFHaW1FUUFZTmtYT1lya2d6cTdoUnZnMzdMVzVoeEdpdklYbC1sWmxMRQ?oc=5"
+    },
+    {
+      "cat": "store",
+      "lead": true,
+      "region": "overseas",
+      "d": "2026-12-14",
+      "title": "港股异动 | 泡泡玛特大涨5%；纽约旗舰店本月18日开业，高管称明年将持续在美扩张 港美股资讯",
+      "text": "港股异动 | 泡泡玛特大涨5%；纽约旗舰店本月18日开业，高管称明年将持续在美扩张 港美股资讯",
+      "source": "华盛通",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RaENYeXNfakY1Y185YjZQVDVlWjlyZFo3cEMzSmNjZTFyTEFXclIteWtlNVl2RGJCY0RjeHdFbEh5b29iaWtabzNsZ2RLbFRueGE0TFZhT05sWEMxM21fWUp3?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-14",
+      "title": "（寻味中华丨技艺）千年窑火续“新柴” 淄博琉璃潮出圈",
+      "text": "（寻味中华丨技艺）千年窑火续“新柴” 淄博琉璃潮出圈",
+      "source": "新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sN0lyNW9lU0VvTGhnUEhjZFRaZER2UkdQTUNSZEM3cVlhbnZ0aDVFem1ab0hodnpHVk5YTGR6bFJTS1lQNmV2anRIbjBsUWZMZHlETFV3T190SkxxUnNyOEZSTWFkTTh1TEl1V2hjZ0VWT3lma0E?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-14",
+      "title": "泡泡玛特的IP你最喜欢哪",
+      "text": "泡泡玛特的IP你最喜欢哪",
+      "source": "虎扑",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wX1A3NGlEWEVuSUU3NHF0RU5oU092Z0g2U0l2azNnWDJJaE1WVEVWUjM2R2F3UmRnY3dhR1FLQ3VMaEF1TFdqQmMzcF9NWFZzMDJ4aGh0NE9iNzB5RGplaw?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-14",
+      "title": "消费板块有望走出跨年行情？新消费概念走强，港股通消费ETF汇添富(159268)指数涨超1%！消费ETF汇添富(159928)今日盘中获净申购2.2亿份",
+      "text": "消费板块有望走出跨年行情？新消费概念走强，港股通消费ETF汇添富(159268)指数涨超1%！消费ETF汇添富(159928)今日盘中获净申购2.2亿份",
+      "source": "Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Va1VUN0hTVDJCcUdOYmtiQTh3dWdwR3Y3Q2FsUVhhTFRjbHVGemZXNFpTZ2F6TWxxd05HaWNFXzFFc2Rpdzh6WVdOUk4tVE00cC1DV2dITVI?oc=5"
+    },
+    {
+      "cat": "collab",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-14",
+      "title": "联名配色手机有哪些推荐？4款限定机型横评，2个维度说清怎么选+FAQ",
+      "text": "联名配色手机有哪些推荐？4款限定机型横评，2个维度说清怎么选+FAQ",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41QUVFZVBfWGJCbmJMTXhFYUpWbDhhMXctVXFjak4wbnB3Z3daMnpGMWVSVFB5RldhcGItTHRsci1yd2JqZGRJcUJyYlBleWVkVkNVblhFQnMxeUUtcmt3?oc=5"
+    },
+    {
+      "cat": "store",
+      "lead": true,
+      "region": "overseas",
+      "d": "2026-12-13",
+      "title": "泡泡玛特美国首家全球旗舰店将于12月18日开业",
+      "text": "泡泡玛特美国首家全球旗舰店将于12月18日开业",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiOExuejgyTW1tZEF4RlFmMlFvbzlvUE5UVUtSa1A2R3g2YjBsSzFPRWphb3RqejExRTVicXctUmhZRlRXZGVKSllHWQ?oc=5"
+    },
+    {
+      "cat": "store",
+      "lead": true,
+      "region": "overseas",
+      "d": "2026-12-13",
+      "title": "今日数据精选：泡泡玛特首家全球旗舰店开到纽约；全球最长寿者117岁离世",
+      "text": "今日数据精选：泡泡玛特首家全球旗舰店开到纽约；全球最长寿者117岁离世",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdzMGFVanlCMzEtWncyTnJsQlVacEROQnh5R1ZzT1RPbDY3WDRJYU1fV3Y3emllYWU2UnVjVnNTU2FPZTQxVmtkOXdpTG9WVDdKdFFFMVR3a013TUJWVFJEZzd2bmFONVlUOVdiSlFrX1JHa3FlcjduNndscXFvdW9hcHhiWmh4VE40bQ?oc=5"
+    },
+    {
+      "cat": "store",
+      "lead": true,
+      "region": "overseas",
+      "d": "2026-12-13",
+      "title": "泡泡玛特纽约旗舰店12月18日开业营业面积7000平方英尺_滚动新闻_财经",
+      "text": "泡泡玛特纽约旗舰店12月18日开业营业面积7000平方英尺_滚动新闻_财经",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04X2tXR1pJQWdqTnVVSWpCaDdEdWhjNG91eHBqcHFQdDd5b3lSTjhMcGV6aDgxY2RHLW4tb296M05nWFNISmVpekVQQ2t5azQzVFJ6R1JERFhPVU9oRldHOQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "overseas",
+      "d": "2026-12-13",
+      "title": "泡泡玛特杀进纽约第五大道：中国IP开始争夺全球消费市场的话语权",
+      "text": "泡泡玛特杀进纽约第五大道：中国IP开始争夺全球消费市场的话语权",
+      "source": "雪球",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SbWNfQlR6LTU0d01aLWlROHk0VXBvVExnZlpOekhIdHFDUEw0WXNyelQySFNHMXRTNUtZYk0xbkJGS2xKUGhEMUxDc0Fhc2J0?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-13",
+      "title": "课代表来啦！泡泡玛特2024年度业绩发布会要点速览",
+      "text": "课代表来啦！泡泡玛特2024年度业绩发布会要点速览",
+      "source": "雪球",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RM2RydzUyRTczOTZYcW1LY3BMOF85X3RrZDdBcko2MUZVX2NBYmozT3hiR3JHZ09DUW5uV1Y4anFXSDYtSk9FUGVMd0V3WTkycWtMajZn?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-12",
+      "title": "段永平和王宁世纪合影一天后，泡泡玛特挤进中国500强",
+      "text": "段永平和王宁世纪合影一天后，泡泡玛特挤进中国500强",
+      "source": "中访网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tM2paSDR6QjBXMlFhUUdvOWNTMTFBb1FyeU1CVVJPZ0ZYZG1sNk9HV2tTcVdzdVhEaDd4aTJfWE9VcVZIclRmLUZaRkd1Nmswa01PQw?oc=5"
+    },
+    {
+      "cat": "store",
+      "lead": false,
+      "region": "overseas",
+      "d": "2026-12-11",
+      "title": "泡泡玛特海外门店最多的五国，只有印尼不是发达国家",
+      "text": "泡泡玛特海外门店最多的五国，只有印尼不是发达国家",
+      "source": "网易新闻客户端",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nV1pDTG41WWMxWG1KcDFIbERyZFFKYkFXUGZTYXF5T2xmeno5R0k4M2dPbU42dE0yb3JiQWx1SWRsOGRXa19OWnhld1hVUzBjbjYw?oc=5"
+    },
+    {
+      "cat": "collab",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-11",
+      "title": "EXO x 泡泡玛特联名来了！耳机包+擦手巾，可爱又实用！ ​",
+      "text": "EXO x 泡泡玛特联名来了！耳机包+擦手巾，可爱又实用！ ​",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JbW5ZXzlpV3Y3a0p0UkJBTjNUWWI2VHZhck1BWlh5LVNhODdUbVNmTzVqdUI0aUZDYzhSazY2YncxN1RkaGE4TWxRMGIzOENKSVlGd0hpM3VGTVh5QnNKQVpKSQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-11",
+      "title": "我的江山#泡泡玛特# ​",
+      "text": "我的江山#泡泡玛特# ​",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjaWVGLTRPaWxaQUk1NmFveUxoLXoyUGVOQkVhM0FuVnBDMUhzT0pIclp1dWlwQ2M3QmpZSExsN0luWk9qdTJ4ZF93ajZhcXBjdk52Z0F0TjI1ZHRUMFc2eXFrSQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-10",
+      "title": "从“樱桃味”小熊到“没有射手”，朴灿烈把这份偏爱玩成了双向奔赴|SMTOWN|泡泡玛特|朴灿烈|EXO|HACIPUPU_新浪新闻",
+      "text": "从“樱桃味”小熊到“没有射手”，朴灿烈把这份偏爱玩成了双向奔赴|SMTOWN|泡泡玛特|朴灿烈|EXO|HACIPUPU_新浪新闻",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yRDVYQncxUzlaQmNkbVU5akd6T19xR0E4b3o3cHhsM0ExeTE2SlNxc2tTUTZQT1M3WDFfZFY5YlRuTDh3VW1RSTQtejZoc2k4ZDBwR2JxWHd1QnFRTGNyelVySQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-10",
+      "title": "Baby Teeth拿下耳塞品牌Loop的创意业务",
+      "text": "Baby Teeth拿下耳塞品牌Loop的创意业务",
+      "source": "4A广告网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9adEVjT2x3UGdXTEtDeE9JV3lsMEdwVndjMnpWX0xFTzdKY0ZwSEVSY2Z5c190V1V4M2J3VjhNQ20yWWpGUnRpbThnMXZFVWNIaFZGVm9kYXBnbkwtVlhz?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-10",
+      "title": "星星人把心愿写满小本本，12 月 11 日上海见面|POP MART|星星人|上海港汇恒隆广场|祝你心愿达成_新浪新闻",
+      "text": "星星人把心愿写满小本本，12 月 11 日上海见面|POP MART|星星人|上海港汇恒隆广场|祝你心愿达成_新浪新闻",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sbHY5eHc2TmttWmZKd2lZUldKNFp1N2ktMHhrQlBVVEl0Y1B1Wm1wWVA1TWxDdWtwRUxtS1o2QkFJUUdodmxlYTNscUJDVzBaZGFhcXhxVkhCZmlQQmNmOExUUQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-12-09",
+      "title": "泡泡玛特的IP故事还能讲多久？",
+      "text": "泡泡玛特的IP故事还能讲多久？",
+      "source": "缅甸金凤凰报",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVlU2REg1ZjM3SkZUQ2ZnZlduaENNczBIaEN0YVhNY2FRekVuS2k3R2ZuX3dVMkN1WjllNjk1X1FnMDVMVnlGUndnWnpNYVM5eEFoTmlUVlpNdWhwdUZITm10MHhLM3A2Uk1JZkJuYlRBTE5BOGR2NVdEdTFDRzRmUFJMbFg?oc=5"
+    },
+    {
+      "cat": "store",
+      "lead": true,
+      "region": "china",
+      "d": "2026-12-08",
+      "title": "青木科技：目前仅为泡泡玛特天猫旗舰店提供电商代运营服务，该项目收入占整体营收比重较低",
+      "text": "青木科技：目前仅为泡泡玛特天猫旗舰店提供电商代运营服务，该项目收入占整体营收比重较低",
+      "source": "东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zTS1MRGNvWWtOZlpoY185d1FzRFB2UnpJZHdpUFZBbnJxT1JFSTBTNXk3SDFwRFZkb2RtQVo1Q19ObGx2TVlXOTVhcW5yRk9zRnNoZjRDQlY1cEctdjJRZ25DQXd1dw?oc=5"
     },
     {
       "cat": "collab",
       "lead": false,
       "region": "china",
       "d": "2026-12-06",
-      "title": "EXO与泡泡玛特联名，好可爱啊！！ ​",
-      "text": "EXO与泡泡玛特联名，好可爱啊！！ ​",
+      "title": "明明架上摆着却搜不到？EXO 泡泡玛特联名款疑似未发售|泡泡玛特|EXO|盲盒",
+      "text": "明明架上摆着却搜不到？EXO 泡泡玛特联名款疑似未发售|泡泡玛特|EXO|盲盒",
       "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rN1JpTnJ6ZXhxWHFGZjFTclJmcGxMSERod290S2pjZkRSWFVDMmx3bzlrZHRiTTJMV2ZpUmhNcXdiSEpfakQ0cDl2QVl0Vkg3QUlZYlRVNXM2cnpOQnQwdlpWZw?oc=5"
-    },
-    {
-      "cat": "collab",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-06",
-      "title": "#EXO泡泡玛特联名# EXO泡泡玛特联名来了金俊勉 朴灿烈 吴世勋 都暻秀 金钟仁",
-      "text": "#EXO泡泡玛特联名# EXO泡泡玛特联名来了金俊勉 朴灿烈 吴世勋 都暻秀 金钟仁",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Qcm00X0dNejZNT25PTkhfYzhmeEN1aGd6T3hqMW1TV3RuSFNOOUFKRVM4ZklyUXNFY29MdnBMSWVRUmxNYmF4NGpvMzVkRkNEeWxjVHY0OURQeE5aYmppVXF5Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oRnBzTW1tbWV5bndUVk1SRmtHeUVPOFJMS3R4QWktdkc2UmdDYlBuN3pPd3Z3VkotWUxEUkhGclJuUjFQZVY4YVFQMEdjZlpKc3gyYkpqTld6dUVBa1J0Mnl3WQ?oc=5"
     },
     {
       "cat": "other",
@@ -40,87 +230,7 @@
       "title": "新浪网·",
       "text": "新浪网·",
       "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TV2prMUQxQm9ra19TUDEtZTgzRXZkQnFrbHpPV012RmNZSVFCSUg2RWFPU3UyaGFQSWtDLVlBd1dTRjRERVk2ZzhiQVR6YVBvUUJJZXJnZEZQVERVN3pqenc3QQ?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-06",
-      "title": "“星星人”登场、民企代表坐C位：这场国新办见面会谈到了未来和担当",
-      "text": "“星星人”登场、民企代表坐C位：这场国新办见面会谈到了未来和担当",
-      "source": "华人头条",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUC1kYnBrS0tnSXlrWnRiZ1NSOENzNTBQaGgweWdleDlCdk5QOVljVlgzQXVZUmt5Zkl6SUJ3TXA3bU85NXV6N0thaUFaaE5peThxc0xXMGoyelZNZ3pnRUpWcXFROTl6aHFsWkV0eTlEaEhUSjlreEJxUloxcEw1SEJYa0dlaW5PakE?oc=5"
-    },
-    {
-      "cat": "collab",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-05",
-      "title": "联名配色手机有哪些推荐？6款限定机型横评，2个维度说清怎么选+FAQ",
-      "text": "联名配色手机有哪些推荐？6款限定机型横评，2个维度说清怎么选+FAQ",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZOTlDbkY5LXZHMHdfZy1TUVlCUzA2a2RmcGlYWURIQVJ4OG1qN3FYcW5LNjJyWFljeXVFbUhFUFl4RnFjUE5YdlYxY1lmXzRYY1hnby1ET2NvdENGR3Mw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-05",
-      "title": "高盛：名创优品第三季GMV强劲 布鲁可线上加速",
-      "text": "高盛：名创优品第三季GMV强劲 布鲁可线上加速",
-      "source": "新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYWhwNkE2c1NYU2VrYTh0TElQcFAzdzl5R0pXcFZZM2RuenNPSENZanhoSWYwVFVHOHRMOTkxYlh3aFJiREp1dkV4XzJhWmczcTNudDVXVEhmc1R0NE9jejkzRlhLOEE4R2VIYjdqM1NrTzRIdlo4dkNPeTRnVmZqYnRDR0NIbC1oQk9zeVEwdy1HX2k1QmRSSFNpckh4M0htc2RDSC03bkFZRHpTa3N2SDBzZlpDTi02OXA1c3hWMFktQlFSZFliekpZbUZIM0NiNFJIUFFpUE5Ga0RtRGJJUy1wcDFfTnYzTTJFTS1DWFhSV1JNb1M3ejYyeU9nQm5ZZFFmRW80eloxdUFuRVlyQUIwd1M5N2RVTm1PTg?oc=5"
-    },
-    {
-      "cat": "expo",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-05",
-      "title": "冬季游泡泡玛特城市乐园，女子玩游戏中了特等奖",
-      "text": "冬季游泡泡玛特城市乐园，女子玩游戏中了特等奖",
-      "source": "网易新闻客户端",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80cDNHOWZRLUZhOFpsc2dvOHZ0R3JKWmEwVlI3X0xsM2psWHM5X2hyNDV5VExUb0xPQ3UzZ1p3Y2lmVnVzV0wxXzBYaDh6cFBQT25R?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-05",
-      "title": "暑假景点门票涨价吗？2026年34家景区实测：80%没涨+千家免票+FAQ",
-      "text": "暑假景点门票涨价吗？2026年34家景区实测：80%没涨+千家免票+FAQ",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12Z2d3SXZQSmdTWWNDRFJPN2FXemNMVG56azAydW91XzJhdzk3SDB6N1ExUUNaTE5ITFdHVE5tTlZWTFY4NURUUjRUaHhreGxMeUtqUHJEako3TEdCQTNMVExQV2dOTm5OQnc?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-05",
-      "title": "暑假景点门票涨价吗？2026实测80%没涨+3类人省钱策略+FAQ",
-      "text": "暑假景点门票涨价吗？2026实测80%没涨+3类人省钱策略+FAQ",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90cnRSdFpIcy1TejZ5UloxSFFuYXVFLWhKR1BubVFwZmd5WHhwZ2FWeDI2R1BKS3VJZUt0ZEtibWF1T0Jublp3VWRackJuV0tQZFh2QTZuWDR1b2E3aERR?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-04",
-      "title": "78元的塑料发夹被炒到459元，网友：这难道是女装界的泡泡玛特",
-      "text": "78元的塑料发夹被炒到459元，网友：这难道是女装界的泡泡玛特",
-      "source": "华声在线",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91ZUlpbkJ5amJLTE1yZk5OY0hORGRZS1UwdjU2YUhOdk1sOG9RVXJpaldJZlNDaVBfcGF4aU1FS0FhYnhXRUwzTklUVU5jZjh4ZkhIRGNIVzF5Q2ZkaVpN?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-04",
-      "title": "排队8小时、二手溢价8倍！“女装界泡泡玛特”的饥饿游戏",
-      "text": "排队8小时、二手溢价8倍！“女装界泡泡玛特”的饥饿游戏",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGMySWVCd2lxUHZ6VkVPNGhCS1NXNVN6enNad3ZqLVZCMFhUZmd4SWNkS0laY0U5V3NYNkQxcUxxV2N3d2pyd0lnMzROQXpvQWFrMklKcmYtRXF0dVlIOFhHQ0VlSzdxOW1UUzFHRU15VTlNc3ZXRTRYUndCalRrYXpDNjlqeGZz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sODAycGhTb1VqZEloV0dvYjVhbkdmSnNNZDk1NVlnbzJwWkQzMDRybzNHNG9sZnctaVNQV1cwakFRZ3M1VjVZc2JLcDhmQTFZZ0VhQTVXNVVfdGdFeWEzaW5wMA?oc=5"
     },
     {
       "cat": "other",
@@ -143,46 +253,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWJ2WEZ1aTk4TkZxelFaUVIxbkV2MENOTmplTWkyVE9qckhwTktxT1JwSUlxRjctTU00OFJpVXBBZld5c2tSb3FUNGVVd1FMMjJ5S0Z6YXBfdGtDSkwwY0xWU2g5U0paYWdkTjUyRGlKbjltd3VFV194R18wU0NIejNWeVhtcUMx?oc=5"
     },
     {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-04",
-      "title": "泡泡玛特一周动向：季度收益近腰斩IP烘焙店开进北京- 品牌",
-      "text": "泡泡玛特一周动向：季度收益近腰斩IP烘焙店开进北京- 品牌",
-      "source": "亿邦动力",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ISU1ENWM0NjZWV25oMTNka1BYX0R6WjZiT1h3UkZjT1lWSEVwRVZYN2FUSFV4MDE1Qk5jX0QxbDFLNHNPSkRrSlI4VGdXemZoYzhwakxB?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-03",
-      "title": "向泡泡玛特致歉后，拓竹终于赢了罗小黑",
-      "text": "向泡泡玛特致歉后，拓竹终于赢了罗小黑",
-      "source": "36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Fc3VlcE1hZEdKN09uNWtCdGNNQmZGb1JPOThPZkpxRWpZNm1lUExjcElxVHZrbGxBNnV0ZDh5bFFXYUllTFhTbng3MkI5dw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-03",
-      "title": "“女装界泡泡玛特”杭州排队：一枚发夹原价68，二手挂到459",
-      "text": "“女装界泡泡玛特”杭州排队：一枚发夹原价68，二手挂到459",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmhUeW95VThwb2dRMHhoUTFvODB5NFBrNE4tellQYmpVdm1iNllZbTFZN3Z1SFVOZnBTeHpBNTBXZEY2Sm5VVWI3RHk0eU84dEVLZDRFOE0yellqY1VMS3hvWW9iUW4ySEc2TXdvbXZKSUlBVnBILVQ2MUFVekh0SjFfVTU5NGxsT2Vzcw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-03",
-      "title": "耶 抽到了不喜欢的盲盒 http://t.cn/R08zpOf ​",
-      "text": "耶 抽到了不喜欢的盲盒 http://t.cn/R08zpOf ​",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14MzlGQzYzN2pEYnZWbi1mN3NVZWR5TkRuejNNTFFXMGNzdkUwU0lGbVRHSWRFbXh2U282bjBrN1BrYUN4Q2JEUWpGYk9jVGV5NmVUN29fZ0dGbFM4YmQzRDltYw?oc=5"
-    },
-    {
       "cat": "collab",
       "lead": false,
       "region": "china",
@@ -196,81 +266,11 @@
       "cat": "other",
       "lead": false,
       "region": "china",
-      "d": "2026-12-03",
-      "title": "以多元产品重述电子时代下的生活： 泡泡玛特旗下IP SKULLPANDA推出两大新品系列",
-      "text": "以多元产品重述电子时代下的生活： 泡泡玛特旗下IP SKULLPANDA推出两大新品系列",
-      "source": "时尚COSMO",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5paERtN05LZjJwaUI3QzZUTXE0SWlITW5ic1pRYVVmTGstNldVdGtFdEVTc2UxMGNfRW14UTZVN3pHSGxITWh1R0pkaW1YUTZ4by1QVXA5cm5oaEwyX1E?oc=5"
-    },
-    {
-      "cat": "expo",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-03",
-      "title": "主题乐园暑假去人均花多少钱？2026实测：86元到2578元差30倍，3档预算说清+FAQ",
-      "text": "主题乐园暑假去人均花多少钱？2026实测：86元到2578元差30倍，3档预算说清+FAQ",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rOHVDbktEa0hWWG9ab1RiMm1xZFFfZEhCTVBUMVRFQmhVQnJnY0YxMk4wNkh3eVNnVTVhUVhzVFFQaEQ3a2FKTlM3Q3FYOHhFOUkzM1F0X2gwNTNQTGQ3MkVUaHRNVFI4bzZ6c3RTSFpWVENiQVYtYlh5bDNzQQ?oc=5"
-    },
-    {
-      "cat": "expo",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-03",
-      "title": "主题乐园暑假去人均花多少钱？238元到2578元差在哪？3个维度算清账+FAQ",
-      "text": "主题乐园暑假去人均花多少钱？238元到2578元差在哪？3个维度算清账+FAQ",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80cGkwMm53cmZLWU52LWhnNWxwQ3NVdDZFNFFkcUE3ajlheEhFLS1hMWI5UWRfRVBLdGNlS0FPSHZkNmdnSGtGMXR2MUY3c2lkX2JqMkJhbTVibUYtWnhnRWk0Qk5SV0VjX0g3a3RkSQ?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "overseas",
-      "d": "2026-12-03",
-      "title": "cdf三亚国际免税城",
-      "text": "cdf三亚国际免税城",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWVWlaWjhDOENjcWx6bmNtSnAydFFKdmdMRDBUNmlPa2NiYmdZZkg4Wm0xMzdOZldjUDEwUmFJcFEteHNZUnEwR2plRHVOcEVmTEh4UVhxSS00OU1qQUJNVFk3bw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-02",
-      "title": "TWOI成了女装界泡泡玛特？78元发夹被炒到459元",
-      "text": "TWOI成了女装界泡泡玛特？78元发夹被炒到459元",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWXY2aS1veHVVazFfN3JDc1VHQXdab21tb21lYzVzNjB3WmpQOHpFaHMwRm1PTXBETTVMWi1iZGdZcHdEY0ZiS20wcnJvOEducHNyc3BHaW1mS3otWkdUS3BEOXFuVnBBXzRZeFFqeXZId0sxTTNuSWprcTR1UlgySXlmMUsxYlRDTV9YVQ?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-02",
-      "title": "女装界泡泡玛特78元发夹被炒到459元 限量发售引发抢购热潮",
-      "text": "女装界泡泡玛特78元发夹被炒到459元 限量发售引发抢购热潮",
-      "source": "中华网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsT2NSVlhZR2oySktWV2VGa3dkU3lFd3NwUk13Z2VnMzFTX2FjdXlhTGZiQTk5bm93aER2YUthWHhfRzBaVjJVc2pFdUo0ckxkcktBOXBneVlkVnNPdFAwOEk4eXZaMGJjdV9MYmwwWGs?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
       "d": "2026-12-02",
       "title": "从“一娃难求”到“单季腰斩”：泡泡玛特的下一个Labubu在哪？",
       "text": "从“一娃难求”到“单季腰斩”：泡泡玛特的下一个Labubu在哪？",
       "source": "文轩新闻",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TaUNjMW9VcTNhNloxdGZmdTZHOHZSTlBERGJaZXVkcm9fX1lCZ1BvUVotcURJN2JDTEl1c3JRLXhNdnlSNG5vQ3NCODRaUkE?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-12-01",
-      "title": "女装界的泡泡玛特：50万粉丝，怎么撬动6个亿？",
-      "text": "女装界的泡泡玛特：50万粉丝，怎么撬动6个亿？",
-      "source": "虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hZk9PX2NuNF9JWjdPSXdMVUFwZzRlVjdoSDdIR2g5aVFzdXEtbktPRXFmeTRVXzZ4ZUtEcXh6N0ZJbVBJSk4wZ040XzlDZzluN1V1VQ?oc=5"
     },
     {
       "cat": "collab",
@@ -283,14 +283,34 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CN2NVeFF6SGdtU0NaZjlzWC1pTk5QTWhFX0J2M0pOMUVERTF2NGpDalJPR2UtakVhcHVYMmlNSlBvODJIT1gzbml0QTR4R3lBZEdSb2Z4SlFyUlkxelhRV25IbGVBTnYxc2NpeEt5Z3d6OWZpbUd3ZFgxV19zQQ?oc=5"
     },
     {
+      "cat": "expo",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-30",
+      "title": "#漫步北京# 朝阳公园·泡泡玛特城市乐园～[老师爱你] http://t.cn/A6HI0Bh2 ​",
+      "text": "#漫步北京# 朝阳公园·泡泡玛特城市乐园～[老师爱你] http://t.cn/A6HI0Bh2 ​",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Nek9uOUg1Y185WXgtUnlKbWhUb042VEtRVGNIelJlNmczbGVZaDlTVnAwQ0VNSkhKTHNGTVpIMTl6Y0ladUJybzUtdVJBVVFmVDFWeUFPd0MwUDBGVUQtcjJJbw?oc=5"
+    },
+    {
       "cat": "other",
       "lead": false,
       "region": "overseas",
-      "d": "2026-12-01",
-      "title": "泡泡玛特亮相美国百年文化庆典",
-      "text": "泡泡玛特亮相美国百年文化庆典",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94a2tpZWRUQ1VWT0Zya1lJMVNhXzBUMEpQTkFfRHNBWFVzYmQyLWxKOUVZekVCcjBxSTh2el9PTUh2WV9nZGI2M0tueXBGMDNyWHFscmVoWFJSdU94MkJUUg?oc=5"
+      "d": "2026-11-29",
+      "title": "LABUBU等超人气IP齐聚纽约 主题花车首次化身音乐舞台",
+      "text": "LABUBU等超人气IP齐聚纽约 主题花车首次化身音乐舞台",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90R0k3VDZ4bi1LR2RmNThQaWtwS1FJS3dtdUtQLThEeFBuYjNLSXB2Unp6dkR4eGRKazJYTjZrNmJuczc0RVdYUUsxQzZaVjZtNFZGeE91SXkyclpjd2oyRnVYNzhJbkhpNVhtSjhlT0d4ektVaGRSTA?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "overseas",
+      "d": "2026-11-29",
+      "title": "泡泡玛特旗下LABUBU、星星人等IP亮相纽约，DUCKOO迎来全球首秀",
+      "text": "泡泡玛特旗下LABUBU、星星人等IP亮相纽约，DUCKOO迎来全球首秀",
+      "source": "huacheng.gz-cmc.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWXo5ZjZ2X29nb0MxS3RWRnZrV1U2X1JSeDdxTmQ3WDNNNC1VZ3JCNGZQTVc4Q0JwSmdHdUlOU3lVbVpPYlVUZS1QM1ZfVGVVN2RZMnlHU0FFLUd3T2piVm9SMi1Pd3FXQ0hmekt0MmdIN0hqZlp6dmNkVUhmUnFOR3VLcGFxY29BSVE?oc=5"
     },
     {
       "cat": "other",
@@ -307,60 +327,120 @@
       "lead": false,
       "region": "overseas",
       "d": "2026-11-29",
-      "title": "LABUBU等超人气IP齐聚纽约主题花车首次化身音乐舞台|泡泡玛特|星星人|星星|潮玩|百老汇_新浪新闻",
-      "text": "LABUBU等超人气IP齐聚纽约主题花车首次化身音乐舞台|泡泡玛特|星星人|星星|潮玩|百老汇_新浪新闻",
-      "source": "新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLZVNabGFya2xxVEdqYm1tRkM5MmpkWHdSS3l1VEI5b250cTljY3FzWVk0WjRiYmdMdC11bGV1YjFOUDdVTG1RMHlWUko2R1JDLWtNc1RjY25MZXljdjVzRE4tbHBjWXVtTEZZX1VxV1ZybVFjaFJUQlRacTk?oc=5"
+      "title": "国产潮玩闪耀纽约！泡泡玛特再登百年花车巡游，LABUBU、星星人等IP齐聚",
+      "text": "国产潮玩闪耀纽约！泡泡玛特再登百年花车巡游，LABUBU、星星人等IP齐聚",
+      "source": "星岛环球网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QcXFsYk5pRGZHRjRVSnZLa2VjbjNyRnZtMjFHMEk1SE1rNFpKdGNGSWczaVRHOFkteEpHbHFMd2FkMEJUN05yb2dYMDdXX2ZkWi1oRHJId3FoZC03dkxsb3NobmY?oc=5"
     },
     {
       "cat": "collab",
       "lead": false,
       "region": "china",
       "d": "2026-11-27",
-      "title": "吃118元套餐得泡泡玛特人气IP联名挂饰，你会去吗",
-      "text": "吃118元套餐得泡泡玛特人气IP联名挂饰，你会去吗",
-      "source": "腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2RXZYZUZrT0hLekpjdXVpWTdUZkRYb3RtWUQ3dmdJaVhMZEJwWW54SlFUSUNTTUhxRXg3eWZmeXdiaXF5bnNSVFdmVXNKTENVaEgyaExR?oc=5"
+      "title": "IVE x 泡泡玛特联名玩偶实物公开，完全美萌！ ​",
+      "text": "IVE x 泡泡玛特联名玩偶实物公开，完全美萌！ ​",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVY19HM053UXBJZkFJeXVlSmFGanhEdERsQzFHdFpNSk9CX1dYUW5QQnl1My13X1JGZjNxZmI5U1l2SEVLbjB5NzgzQzRQV1pSZHVFQjNOUTN6UUdCdDJvYVFJQQ?oc=5"
     },
     {
-      "cat": "store",
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-27",
+      "title": "把 SEVENTEEN 装进毛绒里，13 个拥抱想给你个软乎乎的依靠|SEVENTEEN|泡泡玛特|PetiTEEN_新浪新闻",
+      "text": "把 SEVENTEEN 装进毛绒里，13 个拥抱想给你个软乎乎的依靠|SEVENTEEN|泡泡玛特|PetiTEEN_新浪新闻",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3cWNxUzIzcVBOaHBqWDNHMHNxUnNoaElhYXVtOEtVTWk0SUhqbE1WM0w0RWVlY3JIOEctXzJDcnZXOWt6V1o3NVBTd1ozcXplbGdYWHh4d2hpMVIxWGtMWFlCdw?oc=5"
+    },
+    {
+      "cat": "collab",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-27",
+      "title": "IVE 泡泡玛特联名毛绒公仔今日开售|泡泡玛特|IVE|联名公仔",
+      "text": "IVE 泡泡玛特联名毛绒公仔今日开售|泡泡玛特|IVE|联名公仔",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DdDZnLV9RSHFONTQ5NVMxWlpOSExQVFpZTUJ0eTRqc1hWYnh5bnJ5aVVQN1R6Vm4xc2pKR0daNFZZZmo5UWtEY3p6Q2pSanpkaF8tVjFVT0ktckdFV2NlempMWQ?oc=5"
+    },
+    {
+      "cat": "collab",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-27",
+      "title": "#JUN文俊辉[超话]# PetiTEEN From SEVENTEEN 泡泡玛特联名官宣 OCL大融合",
+      "text": "#JUN文俊辉[超话]# PetiTEEN From SEVENTEEN 泡泡玛特联名官宣 OCL大融合",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01NzVtbTJiWWVhNEtNZjM0VzI2Y3hLSTZGeGM3M0V0b29EMGh3LXRzRm1QZG1LdGFINWNfaWhadXJhU0JjT0hOUkRSVlczc0VwVmRBNnNhTzNlUUN0WGEtWTgxWQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-27",
+      "title": "收益腰斩、新品破发、黄牛离场，泡泡玛特走下神坛",
+      "text": "收益腰斩、新品破发、黄牛离场，泡泡玛特走下神坛",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81VlliZ0g1N01MS0FTSXVoNmN4NTBkRWxKLTE3RXctdy1ROUJxdnk1VUhEZWVnQlNyMHMwck1yT2ZtcDlSSjh3R3A4eXM5ZnlZODdSYW1QcEV5LXhDTFhEZW5lQTZOa1ZEcS1hMHNTTQ?oc=5"
+    },
+    {
+      "cat": "expo",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-27",
+      "title": "主题乐园暑假去人均花多少钱？2026实测：238元到2578元差在哪+FAQ",
+      "text": "主题乐园暑假去人均花多少钱？2026实测：238元到2578元差在哪+FAQ",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hejI4My02bE5sem1fZVpPTVBlbmZqSHVMM29IYmpNY2JueVgyTmRnQVJlcDRMRUpWNXVMMkVwc0NFQmgzdU1YcjRCSjFPaW1jQ0lZTHRXaUFZVGZYYnRZ?oc=5"
+    },
+    {
+      "cat": "other",
       "lead": false,
       "region": "china",
       "d": "2026-11-26",
-      "title": "武汉5家“泡泡玛特”门店报警，30个盲盒被盗；警方：女子趁店员转身将商品塞进包，后另一男子二次盗窃，均被抓；辩称因儿子喜爱盲盒行窃",
-      "text": "武汉5家“泡泡玛特”门店报警，30个盲盒被盗；警方：女子趁店员转身将商品塞进包，后另一男子二次盗窃，均被抓；辩称因儿子喜爱盲盒行窃",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oTmZsQ2FjMFJabjAtN0lkMTdONW02WHEwbWlwNnRvME9pdGNZMnlqQ2lMdF96dGVXb2h4R21vZEJlejZRTmt3aE4wOVU?oc=5"
+      "title": "#IVE[超话]# IVE x 泡泡玛特首小时销量战报全平台（不含在线抽） 销量破1w➕ 销售额突破180万➕（纯搪胶娃） ​",
+      "text": "#IVE[超话]# IVE x 泡泡玛特首小时销量战报全平台（不含在线抽） 销量破1w➕ 销售额突破180万➕（纯搪胶娃） ​",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pbXVHbWNxaHVsTW5fbU1HSjM4SFhQMkx3VzhmM1lIczBMSkhCMS1fNEdjd2Nac29QaWEtVHhiUkVZcmVvZmdXcjFYV21ITlBRejJkWWpWOFoteTh5NmZsRm5TQQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-26",
+      "title": "我真服了 这个泡泡玛特抽了两次都说这个雪人气死我了😤 ​",
+      "text": "我真服了 这个泡泡玛特抽了两次都说这个雪人气死我了😤 ​",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zUGZtaTZURk9BVnJoQUkwR2lrYWJhLXJsbWxxQjhSS194QWhUMWJGX3pzb2Vua05HWUQtNE9UWFY3Z0dLRzFaQVAxaGRsci1DS2hSQ2pSb2g5d0pYRXdjN05ybw?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-26",
+      "title": "把心愿写进冬日的软雾里，等星星人来帮你实现|POP MART|星星人|祝你心愿达成_新浪新闻",
+      "text": "把心愿写进冬日的软雾里，等星星人来帮你实现|POP MART|星星人|祝你心愿达成_新浪新闻",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MY2hEektlQXpTQ3o3anJpMHh1RGRkc2FXWG83dUhfSXV3S0FWUW9oTm5sN2VYTjM5dXFIbHJKS3E4UVNFc2M0VlhXOUhCa0stcXByX1ZrTWxxaDVtbHpaa0lkMA?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-25",
+      "title": "泡泡玛特Q3营收同比近乎腰斩，盲盒经济失效了吗？",
+      "text": "泡泡玛特Q3营收同比近乎腰斩，盲盒经济失效了吗？",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11ZFI4THI4RXYwTVUxTVpiVE44S01lTHQxb1RZcm0xQlBVdUhoSGhQbWtZV1FLOUlLdnA3UHdxTzNlVEIwXzFPdy1SNGI2QQ?oc=5"
     },
     {
       "cat": "other",
       "lead": false,
       "region": "china",
       "d": "2026-11-24",
-      "title": "财报解读｜泡泡玛特三季度收益同比降45%至50%，高管说法来了",
-      "text": "财报解读｜泡泡玛特三季度收益同比降45%至50%，高管说法来了",
-      "source": "第一财经",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtNV9BS0RTcXdIczE3Y0NvN2oyRmtETllPY0h3UVI5eTA4SnI5ZE5reElTRXhZSm9RZVZuV25QRTh3V1RVc3ZHa1VpMmRhcGI1OWxv?oc=5"
-    },
-    {
-      "cat": "collab",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-24",
-      "title": "泡泡玛特这款 ive 联名好可爱嘴巴好还原元英路人都能一眼认出的程度……好想抽[泪][泪] ​",
-      "text": "泡泡玛特这款 ive 联名好可爱嘴巴好还原元英路人都能一眼认出的程度……好想抽[泪][泪] ​",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrY2ZqanRkNExMYXMxalhaU0JaNU40TTBEMmVXMlZERkxNOEhha0F1TUYwVjdLTV91SFhPdHJPX2JRVUl5dXFWY0l5bkJjUm9xeWhPQjFIMWtrakE2NHdLeS10OA?oc=5"
-    },
-    {
-      "cat": "store",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-22",
-      "title": "#媒体原创 潮玩新爆款来了？泡泡玛特门店疯抢Zsiga！近日，记者走访泡泡玛特门店时发现，现场收银台大排长龙。不少消费者手里拿着旗下IP Zsiga人生秀场系列，据泡泡玛特广州北京路门店工作人员介绍，该款产品自9月下旬上线后一度售罄，近期线下门店采取不定",
-      "text": "#媒体原创 潮玩新爆款来了？泡泡玛特门店疯抢Zsiga！近日，记者走访泡泡玛特门店时发现，现场收银台大排长龙。不少消费者手里拿着旗下IP Zsiga人生秀场系列，据泡泡玛特广州北京路门店工作人员介绍，该款产品自9月下旬上线后一度售罄，近期线下门店采取不定",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ReHpVV3BkaVoxLTR3Unl5NEpjTzZUbDNhaEMzWUczbjFXbFN5ci1NNWRoa1p1a0pMTFVsNUhIdTVwSGg3RVJxV3o5cDVITmExRDVrd0Y0WlZLZ2E5MU4xdUY1eFUwSUxvX0Zz?oc=5"
+      "title": "从名创优品到泡泡玛特，潮玩集体踩刹车",
+      "text": "从名创优品到泡泡玛特，潮玩集体踩刹车",
+      "source": "CBNData-第一财经商业数据中心",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Za3ZJOVd1U0d6dU5BckRBSkNSQzJCc1JiRnhOTGd3UUlydHozSjhaUHNIaHlQQ0t2VGNQN0M5Q2tMMWRLczEyMEZqODg1cFNWMndVdg?oc=5"
     },
     {
       "cat": "other",
@@ -386,6 +466,16 @@
       "cat": "other",
       "lead": false,
       "region": "china",
+      "d": "2026-11-19",
+      "title": "Labubu稀缺感不再 泡泡玛特魔术不灵了？",
+      "text": "Labubu稀缺感不再 泡泡玛特魔术不灵了？",
+      "source": "马来西亚东方日报",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83VHptMGt6NVVOR0JLdkU3QnpBcUF1SVNZWTZYUzZHNzl6QkczcUFFYlMtTFpqQzBhVW5hUElvcVI1SEV6aHVKZ25FREVZQm43cERXUFdFOHpTS3pPVEVHNjczUXBoSGloZUlGU0x0bmRCdw?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
       "d": "2026-11-18",
       "title": "泡泡玛特与名创优品的IP对决，靠渠道定胜负？",
       "text": "泡泡玛特与名创优品的IP对决，靠渠道定胜负？",
@@ -393,24 +483,24 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NMjJ4d19NZ3ZKLXVLSzhzU0ZNS09zZmhCRGh6TnZoa0djOUZXd1ZuSTRGZmdJZjh2RFkwb1ZGaVh2UGVsejhwQTJOU1FRR1ZKZFRPaw?oc=5"
     },
     {
-      "cat": "collab",
+      "cat": "other",
       "lead": false,
       "region": "china",
       "d": "2026-11-18",
-      "title": "世界泳联和泡泡玛特联名，将亮相北京短池世锦赛相关活动",
-      "text": "世界泳联和泡泡玛特联名，将亮相北京短池世锦赛相关活动",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yb1AwYS1NcENma1dySzV1SHc0OUczOUJBWWpFVHZZUGRJbXFiRmdtY2FHblgzc2dUMmhEdWRmS2Q1TVFacjczaS1vdm9JUkkxOUZHY3cxcTN1ajRydHFUeWd1TQ?oc=5"
+      "title": "群控3000台手机抢LABUBU，两黄牛获刑",
+      "text": "群控3000台手机抢LABUBU，两黄牛获刑",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mUmJtZXlqcTU2UWJCMm5aMVV1WjZReUZiR1ZBU3gwaDNfYTlfZ0I3MUprejNpUnZ0QlpBdzd2bHE5endXbmtrbg?oc=5"
     },
     {
       "cat": "other",
       "lead": false,
       "region": "china",
       "d": "2026-11-17",
-      "title": "群控3000台手机抢LABUBU，两黄牛获刑",
-      "text": "群控3000台手机抢LABUBU，两黄牛获刑",
-      "source": "财联社电报",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnUFA2OEJ0aGplWnJRRHhsU3BNRzVWUHQ1MnNNZXp2WWNubXIwU3NHdXNiMWZtbUxwRDV0bTU1QW1tT1l2bWc?oc=5"
+      "title": "泡泡玛特，还在等下一个 LABUBU",
+      "text": "泡泡玛特，还在等下一个 LABUBU",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUxMSXJNMjlBWkhLcTMtOFJ3VXhkeGlBdjdNY2N5NWxIaS1sYTJ3SHRXUGZHUjBTX0lkZWVzOHNWeWRmLVdmQjJwQUlOaXB4R2pPODV0dWxJS1RrZ2I0Q1dEOFh2dzI4LVpIWlRCRnRDYzVENXUwUkRJTmkwN3dmU0U2RnA1SG5B?oc=5"
     },
     {
       "cat": "other",
@@ -426,40 +516,10 @@
       "cat": "other",
       "lead": false,
       "region": "china",
-      "d": "2026-11-17",
-      "title": "261117 泡泡玛特更新 PetiTEEN from SEVENTEEN is here! 准备好迎接最温暖的拥抱和最甜蜜的时光吧…… ​",
-      "text": "261117 泡泡玛特更新 PetiTEEN from SEVENTEEN is here! 准备好迎接最温暖的拥抱和最甜蜜的时光吧…… ​",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zbTNjQWZ2dGpEWGZxdl85bzRjS2xjaGd2aVVCZ3paUHhIclZvaDAybGQ3LVozWk5PZFRzRDdiTWR5a1NPcUwxS1ByM010LWMtS0E5VlAzMVR1WS15LUNYQS1Lcw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-16",
-      "title": "202份文书，泡泡玛特商标战赢了多少？",
-      "text": "202份文书，泡泡玛特商标战赢了多少？",
-      "source": "知产力",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZcWl5NTdjbEM2T2R6QUhGNXhER1hQZ3ZMRXlEcUdwSndldG9qWERqbW5ZbXRzMHV2LWh3TVpkQUlpOU9vQWVBY3FrT2xpbk5YRlEyd1hOZTg?oc=5"
-    },
-    {
-      "cat": "collab",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-16",
-      "title": "泡泡玛特投资的卡牌玩家跨界光伏，是曲线上市还是战略布局？",
-      "text": "泡泡玛特投资的卡牌玩家跨界光伏，是曲线上市还是战略布局？",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GWDdRcU1tUXFQQkFFNGxiQm0wU1lmN3RHczR6UGUtTmFBOW5qcjhTNDRPZXk1Q21GQlpZR3Q3NHhUM2RwaWlxVUxmZ0dmbGsxZlJHMFJoMzlrajBHM3R3dGphY1ZPdw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
       "d": "2026-11-16",
       "title": "“LABUBU”爆款的背后，潮玩的铺量时代，正在落幕！",
       "text": "“LABUBU”爆款的背后，潮玩的铺量时代，正在落幕！",
-      "source": "news.qq.com",
+      "source": "腾讯新闻",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQV0hKbHRWdjJWdVJTZU54MWlzLXJ1a3J4V3FrcWhrTFBwejFLTHJKcjlfLXNCNk9URmVha1RtN3lhd1JWVnEtckw5T05EMWktdUFJTTB3?oc=5"
     },
     {
@@ -485,32 +545,12 @@
     {
       "cat": "other",
       "lead": false,
-      "region": "china",
-      "d": "2026-11-15",
-      "title": "暑假景点门票涨价吗？2026年暑假34家景区实测：泡泡玛特涨到238元、百花山不涨+FAQ",
-      "text": "暑假景点门票涨价吗？2026年暑假34家景区实测：泡泡玛特涨到238元、百花山不涨+FAQ",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83dFlfUUl4MFpHU0VYVkdyQW81MG1fcGs1WmpoREstNmhrWHRzMV9fVGFaS3BTazhqNFM4ZjJpa3B1Nm16R3psNDZnemxyQjFDU2pPZ0FsMW9kd1JEYVN4Q1E5YzNhR20yX3VGQTVldw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
       "region": "overseas",
       "d": "2026-11-13",
       "title": "全球化公司 | 泡泡玛特重回起跑线",
       "text": "全球化公司 | 泡泡玛特重回起跑线",
       "source": "36氪出海",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94RVRfZUp1ODBTUkVEMUpteTE3el9tQWEwSWhIMk9saVBvM2FtVE51RFVGUngyVmwwYUp0dE1KLXFMR04xeUE?oc=5"
-    },
-    {
-      "cat": "collab",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-13",
-      "title": "看了一下别的韩团的泡泡玛特联名和预告图里minive的形状，应该也是这种动物体+人脸的设计，期待[期待] ​",
-      "text": "看了一下别的韩团的泡泡玛特联名和预告图里minive的形状，应该也是这种动物体+人脸的设计，期待[期待] ​",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IU0tTaFVtTUpvejc3RWoyR0hSU29YbFMtR1NGRkJvZFFaNXlnVzVHWmJ3elB6d1l3SUROdERrMnhMdXAzQTJkS3V3RGVBb1A1a0tfQVo1RmlMMGNGV3NsOVRKSQ?oc=5"
     },
     {
       "cat": "expo",
@@ -521,16 +561,6 @@
       "text": "市场最前沿｜造一座乐园，远不止于“盖房子”",
       "source": "凤凰网",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEREpwYWpJUTB4elVWY1RRSTFDR2dteUxudkE2NWg5cVpGWE5ER2ZHVUQ0ei1VWEZJenRaT0M5QUpaNXZjN2Y3blIyQ0k?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-13",
-      "title": "把星星们请进屏幕里，让每次亮屏都变成一场软乎乎的梦|泡泡玛特|星星人|壁纸_新浪新闻",
-      "text": "把星星们请进屏幕里，让每次亮屏都变成一场软乎乎的梦|泡泡玛特|星星人|壁纸_新浪新闻",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aOUpIdEtTaFA2WjZrNG40UVZ1dHNvU2FldGVZeUtya0tZNkV0djJsbG91bmhYVEV0aW1zVkZ1TnlBeEM4UmxtX2JrR21oZXNKWVBGbWFqTHU3dXFja3Bjb01nYw?oc=5"
     },
     {
       "cat": "other",
@@ -559,8 +589,8 @@
       "d": "2026-11-11",
       "title": "很多人都错怪了泡泡玛特",
       "text": "很多人都错怪了泡泡玛特",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3RDN3d4Z3ZJX1ExV1B0RTZoMWhYTWgzckxlQnBwWWl6eXVWRThaVUpiY180UTdOSkVWam5uUmxYbHJMQnhMME5KVVpGM2lFX2RKTkFiOThya0p3U3gzalBtZ3NScC1FSFRUcDI0THVwNDBCbFpzaDhWT0s0VE80Q1hXTkFMdmg1UE9uSzkyQQ?oc=5"
+      "source": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00MU5rYnBrVVVMQ3F4dXN3SUdmLW1nWGRuOExqWndYN2FCcDdDMzc4S180N09WaWlkZUtOR09ETWhQa2NkRTlyRFd2TUU3V3dBME1lMlVB?oc=5"
     },
     {
       "cat": "store",
@@ -575,22 +605,12 @@
     {
       "cat": "other",
       "lead": false,
-      "region": "china",
-      "d": "2026-11-10",
-      "title": "泡泡玛特，还在等下一个 LABUBU",
-      "text": "泡泡玛特，还在等下一个 LABUBU",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81Z1FPU3RCQUdQZ0tVZGJzUmw2Y2FOUTR6alJKNFVkbjQyMUtKOVUya1E3a0dNU0VqN05VWUpGcExrNkUtOWJYcmVKdWhMUQ?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-10",
-      "title": "CHIC-ZHAO1016丨赵丽颖",
-      "text": "CHIC-ZHAO1016丨赵丽颖",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VZmxLUmFnZFdQQjhzR0N5dlpnWGxuQ1hKamRPS1AzQTNabjdhUmxmVEdSdXBUMmNvVFBHemtWd0Ryelk5OXpUQWZJZWpZSkpTUnM5WGFlcDBYT0xSXzVhbXdvZw?oc=5"
+      "region": "overseas",
+      "d": "2026-11-09",
+      "title": "Labubu神话褪色？泡泡玛特美国市场营收暴跌七成 盲盒热潮开始退烧",
+      "text": "Labubu神话褪色？泡泡玛特美国市场营收暴跌七成 盲盒热潮开始退烧",
+      "source": "腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZWlNWjdqc0pEUnZJMzdWYWx3eXlxUUtEUkxud1g0Xzd4SndBa3IybmtyTERkQ2pycjBQT0xKMUpIbE81a1c1aWpjeEx4QXRSSjV4SmFn?oc=5"
     },
     {
       "cat": "collab",
@@ -606,21 +626,21 @@
       "cat": "other",
       "lead": false,
       "region": "china",
-      "d": "2026-11-09",
-      "title": "消费日报｜董宇辉新品遭质疑；安踏前CEO辞职后现身；泡泡玛特进军甜品",
-      "text": "消费日报｜董宇辉新品遭质疑；安踏前CEO辞职后现身；泡泡玛特进军甜品",
-      "source": "观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xbUdNYWRWdVpfenRZUnJ4V0RzSHBqUi1oZjlnclhfdmVoWnpZZXNYcVhKMk5DUUNiOXZYRFNZV0dpd1BEYmNodzg2eFRkRzV6ZVVSQ1BRenVTc2JBcUpRVGtzcVc?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
       "d": "2026-11-08",
       "title": "Labubu销量下滑，这股热潮已经过去了？",
       "text": "Labubu销量下滑，这股热潮已经过去了？",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DMGRRMW0xdDBHbVYzeGhzaGF6bmFiUjJPVU54czVpT0FGRlBRVnBORV9KN0J2eFVDSzV6cVZOaHBKaEZya3p1MTRFbGtHVUwwYUNWMC02TzVTdkhobFd1VGJEZlF5NW_SAWxBVV95cUxNVG80X0Q3YllxVXNEcV85b3hadnRONWlOV25fclNkRnVrb1JLXzhEa0MzWnR5d0kyZXFYZ0gyeTl3RkNVdkxHcE8xTEp2dUtHRS1jVTEyMURKazRvdjhCU3pZU0tYUEM2WWJ6QmU?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-11-06",
+      "title": "299元，泡泡玛特开始卖游戏机|LABUBU|拓麻歌子|玩家|消费者|宠物",
+      "text": "299元，泡泡玛特开始卖游戏机|LABUBU|拓麻歌子|玩家|消费者|宠物",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TSHZiMXkxcWYySFAwVHJTYzJNOEZvVm5zSDBXa1l4Qk9LbGZoblMyVTZ5VGF6NVFCOGN2cE9FbW14NDM2Y2t1Y1E4RklmQV8ydnd4LWhMM3phWUdKYnJvUE5ubTEyODROYnd3NkM1RXFOOVJoUkJvOGJnU3hQZTQ?oc=5"
     },
     {
       "cat": "collab",
@@ -631,16 +651,6 @@
       "text": "泡泡玛特推出联名麻将，售价1999元10分钟售罄",
       "source": "中华网财经",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13dHBOQlFfNUNCSUNQQ1BHemQ3T1FYVFZHN0FuTnFIaFpVa09aaTZqU1hndWxVMTNnU1BKbzc4eVc5M0NvQXUzTlpyaVNnd1dpTkRpUDdvY0F0R0xMWGhaam41Rm5NcU52UmZIU0NIb1BoLTg?oc=5"
-    },
-    {
-      "cat": "collab",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-06",
-      "title": "1999元联名麻将当奢侈品卖？泡泡玛特业绩承压多元化试水",
-      "text": "1999元联名麻将当奢侈品卖？泡泡玛特业绩承压多元化试水",
-      "source": "news.qq.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UbzhrOTNQYUN6aGQ3eHdBaU9aX1lPRnM0dHQyUlhjV3lWN1JYRGVmakY1TlNQUXZLZzB5SU9mbXY4SExuSFhLYXdSZkVuTnBaanZDdnRn?oc=5"
     },
     {
       "cat": "store",
@@ -655,62 +665,12 @@
     {
       "cat": "other",
       "lead": false,
-      "region": "china",
-      "d": "2026-11-05",
-      "title": "中国京冶以科技匠心筑梦文旅融合",
-      "text": "中国京冶以科技匠心筑梦文旅融合",
-      "source": "中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RQUgtRWN2dTVJZnlqRTgtTWlVTkt1VWZOQ0ZTOEl5aFR6d2I4cndYak1tc19Zc1pHLTMtMlc2M2xMdTdxQU54czdkUFEzNHNSeEo0R0Q3N3Iya3JrN3JycTVUWFpRM0EtNFBhTzdqU3M?oc=5"
-    },
-    {
-      "cat": "store",
-      "lead": true,
-      "region": "china",
-      "d": "2026-11-04",
-      "title": "泡泡玛特一周动向：Q3收益同比降45%-50% LABUBU蛋糕北京首店开业- 品牌",
-      "text": "泡泡玛特一周动向：Q3收益同比降45%-50% LABUBU蛋糕北京首店开业- 品牌",
-      "source": "亿邦动力",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FeFhibFZxNWFwNlR5S1lUcm9IX3ViTDBfblBsM0lvV3I0ejBRVEVEbDFOdVNjZmRiSmxCc0EzeTNRcnlLZXZHMFpRYkhfZmR6VWRQMGVR?oc=5"
-    },
-    {
-      "cat": "collab",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-04",
-      "title": "交通银行携手泡泡玛特再出新作，重磅推出Zsiga联名信用卡",
-      "text": "交通银行携手泡泡玛特再出新作，重磅推出Zsiga联名信用卡",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CZGJGa0VRTE1mZWwxR0FWdzBTYW83LTlIckNhcHRfdENxbVI2cnZpZkxvSkdqZlAwWHFabzBUX2tZWUNWekdRaE9BdkR2TklxaFFsdWNyNF9EN3JOZkRjenZvUjI5OTFLZHJHYUFJbHZjMlpiMkRQLQ?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
       "region": "overseas",
-      "d": "2026-11-03",
+      "d": "2026-11-02",
       "title": "泡泡玛特三季度收益同比下滑45%至50%，高基数与海外去库存下IP运营模式受考验",
       "text": "泡泡玛特三季度收益同比下滑45%至50%，高基数与海外去库存下IP运营模式受考验",
       "source": "虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fbFpZZHdwdkttVW5OX2RxOHhjb0dpMDctdUN2a0p6UVBPVEJ6M19sLW1MUTBxbXJ5Z1ZSQV93bF9ETktDQU0wRi0yTGQ1VlVfYVJhYg?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-03",
-      "title": "押中泡泡玛特的黑蚁资本，能给野人先生带来“新剧本”吗？",
-      "text": "押中泡泡玛特的黑蚁资本，能给野人先生带来“新剧本”吗？",
-      "source": "ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sVXZKVFNOU05wX2VudzJaa18wcHBPUUdrNzRMT3o5WXRqdkFGRF94Z0FEOWR1Z0E1dVFjbjNlVnM1VjNQc2lkaDROS21WLXJkc292X2huQlhWc19oa1ZxNA?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-11-02",
-      "title": "全民过日子时代，泡泡玛特先被抛弃？",
-      "text": "全民过日子时代，泡泡玛特先被抛弃？",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaThJWXBzNnBGVVR4bHVCelBCVEpnMGFhOXZDMUdxVnFfVjNudGlaWTZPSXh3WWtoRV9la2Zhdms2ZEYxMWE5TGRDVEplY2tXa0FJRDN1TGVYbVRtcDRUMEdCMVlVdDY0N2tNTFpjWU0tUkhyRTlLZi1RT2txVTBKMVkzWHl3Mi0ybDNBVks3XzJTdXc4ZEQybmFyelNJZE5aX24xOXo5Zw?oc=5"
     },
     {
       "cat": "other",
@@ -737,16 +697,6 @@
       "lead": false,
       "region": "china",
       "d": "2026-10-31",
-      "title": "“黄牛退场”，不是泡泡玛特最大的问题",
-      "text": "“黄牛退场”，不是泡泡玛特最大的问题",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10QzVtZlQ0UjVnWVdsWkg5V3l3dmFmcm5tS0VSaDJJM0xUT3ZneTB4dl9TZk4zVExFcUhVYkZueXdGZW96T20tNFVVMVhzQQ?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-10-31",
       "title": "北京首家！泡泡玛特POP BAKERY开进朝阳合生汇，LABUBU蛋糕48元一个",
       "text": "北京首家！泡泡玛特POP BAKERY开进朝阳合生汇，LABUBU蛋糕48元一个",
       "source": "新浪财经",
@@ -765,12 +715,12 @@
     {
       "cat": "other",
       "lead": false,
-      "region": "overseas",
+      "region": "china",
       "d": "2026-10-30",
-      "title": "别把LABUBU卖爆，算成文化出海",
-      "text": "别把LABUBU卖爆，算成文化出海",
-      "source": "投资界",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82eXVYcmJ3OGEzRkk2blViSm5fRTdBZHlyZ1lKTUd1bnJjbTY5a1BWWjNqZmU4bU8tTThSV0loSGZhbDM3aUk4QXBvZGN1QVA2ZmwwbExR?oc=5"
+      "title": "泡泡玛特三季度收入腰斩，王宁坦言全年目标大概率落空",
+      "text": "泡泡玛特三季度收入腰斩，王宁坦言全年目标大概率落空",
+      "source": "国际金融报",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tcWNxTjZQeE9ueFRaV1IzZTl1OFVHM0RwS0NTemtaNVViRGRjcTI5ZjB4SGF1ckhCTWFiTXJUMWRlazMzSERVOHRER3VrTU4tVVZ1NGVaYWhDSHlIbG1n?oc=5"
     },
     {
       "cat": "other",
@@ -787,10 +737,20 @@
       "lead": false,
       "region": "china",
       "d": "2026-10-29",
-      "title": "LABUBU降温，泡泡玛特腰斩",
-      "text": "LABUBU降温，泡泡玛特腰斩",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yMVdROWNDTXJTdzJsaGhoUElxY0c3NEpfNGNmX2lqNEpQVGJ6TmR2cm0xemV4NjF6aVd1b2R4Sm1wcEowVENYOVBGaTdKQ0l6?oc=5"
+      "title": "第三季度业绩腰斩 泡泡玛特难续高增长？",
+      "text": "第三季度业绩腰斩 泡泡玛特难续高增长？",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUQ4WGFUeDN4anBhdkN6U3NKeEt3UWM4TDJ4ODROS1dWWDA0ZkoybVU2bHB5R2xWblNqeklXTGc0NFlmMXJqdTJ6d3NFTUY2NG1qc1puYXJ1enBHbHNzejdaNzc2NWhvYXUzS1hoTHNmYXVvYmZHVGVMQzBNRG9BVnVUSW5kZw?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-29",
+      "title": "泡泡玛特三季度收入近乎腰斩，LABUBU热潮退去，公司的护城河还在吗？",
+      "text": "泡泡玛特三季度收入近乎腰斩，LABUBU热潮退去，公司的护城河还在吗？",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LTjFmY1M4dFJTajdoNmtkME5OTms3a2VSSlBOaHNKSnp3RW5neEk4ZzBIN1ROdWFqaGswazRIc25fcV9ZaDZuMkpOTmdjVlZubGJLaFB0Yk5iR1hRU0NnNg?oc=5"
     },
     {
       "cat": "other",
@@ -801,16 +761,6 @@
       "text": "LABUBU热度退潮，泡泡玛特靠什么增长？",
       "source": "CBNData-第一财经商业数据中心",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZYnZnU2RvWlgxRHNWWU9IZmVrRHU5ZVlET3JrYU9LZ2ZqN1FMWnV0dFM5U05kSXBFT0VXSk9ZY2xjMU9abi1uZkk4amRfcWlBTE41Yg?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-10-29",
-      "title": "【#泡泡玛特推出全新IP RiboDiary# 】据时尚无国界资讯，泡泡玛特@POPMART泡泡玛特日前正式推出全新原创IP RiboDiary，并同步发布首个系列「森林欢聚日」，涵盖毛绒公仔挂件盲盒、植绒手办盲盒及多款衍生产品。据悉，新IP以一本神奇日记为故事起点，构建与人",
-      "text": "【#泡泡玛特推出全新IP RiboDiary# 】据时尚无国界资讯，泡泡玛特@POPMART泡泡玛特日前正式推出全新原创IP RiboDiary，并同步发布首个系列「森林欢聚日」，涵盖毛绒公仔挂件盲盒、植绒手办盲盒及多款衍生产品。据悉，新IP以一本神奇日记为故事起点，构建与人",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SNWhzak1VLTB3ZTU2RF9GeExUYnBUNjI0ckp1VWFXR1NsaE01NV9TbE1ITmF0cW1HaV9fVzA0SkVlYVlJeVlpeWRrZHhqWE9MVEFQUUZ1Z0ZsbDZIMmw1d2JsZw?oc=5"
     },
     {
       "cat": "other",
@@ -857,36 +807,6 @@
       "lead": false,
       "region": "china",
       "d": "2026-10-28",
-      "title": "泡泡玛特三季报“暴雷”，但符合“最悲观预期”，华尔街怎么看？",
-      "text": "泡泡玛特三季报“暴雷”，但符合“最悲观预期”，华尔街怎么看？",
-      "source": "华尔街见闻",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44OU9jdWFWQWpNbDZFdC00YlVESTlmZnRFWUlaNElPLXZoSndXQU8zZjJsUGpkN29Wa29NSmZCUnZxMkNhS3NOQzhudUVFMEtRVmhJ?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-10-28",
-      "title": "第三季度业绩腰斩，泡泡玛特难续高增长？",
-      "text": "第三季度业绩腰斩，泡泡玛特难续高增长？",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemdoOW90WDRrQ1FHZk9iNTlTV1pZUVJNdS1ja0x3WnpzX1Y5aWpiLU1CMUt3allmeGVLYWsxbldwUDBfazExUWZLMjNfZVgwU29FQU5nX29ES21YVVBGd1hlUGxrZVlvM1MtSVU1Ql9WOHFGaDhld2ZBUnNpd1JqNEhlbHdZelJ1V2xycV9ldw?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "overseas",
-      "d": "2026-10-28",
-      "title": "收益腰斩、海外暴跌，泡泡玛特紧急迫降",
-      "text": "收益腰斩、海外暴跌，泡泡玛特紧急迫降",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPUVQ4c29nRm5TSTdPeE1RdnB4bE1pdGFSY2FwbDlBSWJOYm95eXFmTlVmLWhjWmZXMENTWHB0ZHRudVpGdFlEaDIwMmtNcnJzS3BWTVR4LW10OVJCck5GYVBza3pkclhkaXdSTktjd3BTRGdsTGdjaW1ac3BiZHAzdVVwSHVFdTBpQXhNdjBJTUM4YTI0SXY1SW00c3ozVUVLSWN4a2ktQ1dUdm83NEcwLWxjLUN6dFlJUXgtR1RWYXJpLTMwRVA5WkRnSkVHZzFWWXZwM3BYSDFucURydGt5WjNUME5HdUtjWThsVV8xTFhsZjhmVEpMdVhpYi1QOGxTUUo4enkybjgxX21iU0hUTm5UVzNielZfVFI5N1hIMmFVNVJSMko2dEdUZGZfWE5KcU1mRkg2dTBHV1piXzRGdER6dFNRbUhNNFJxdlRmM3VoV2hjU0Zac2xjdHdRMzl0VzU1dmhnVTY1V0FkSHhnWVNRencxR3hNTGVtckZmWFdPVTJMX2FLTUV4TlNlbnVHdTVMMlNCYzgtekJ2UXJXUTU3M3J6N2Z0MkV2LU9jVGlEUzF5Q1JWTXdUbjJvQ1ZHSC1tMUt1c2Y5Q25RWVpBLXhVcGlmSEg0aFhCdnd5elBzN3FtQ3dsTnFOdUlFd0hKOVFETEV3Ynp1Q1U?oc=5"
-    },
-    {
-      "cat": "other",
-      "lead": false,
-      "region": "china",
-      "d": "2026-10-28",
       "title": "中国蓝观察丨泡泡玛特业绩暴跌 LABUBU不香了？",
       "text": "中国蓝观察丨泡泡玛特业绩暴跌 LABUBU不香了？",
       "source": "新蓝网",
@@ -897,10 +817,90 @@
       "lead": false,
       "region": "china",
       "d": "2026-10-28",
-      "title": "泡泡玛特三季度收入近乎腰斩，LABUBU热潮退去，护城河还在吗？",
-      "text": "泡泡玛特三季度收入近乎腰斩，LABUBU热潮退去，护城河还在吗？",
+      "title": "业绩大跌，泡泡玛特把Labubu装进游戏机",
+      "text": "业绩大跌，泡泡玛特把Labubu装进游戏机",
       "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RZEx4VEd6a0owWnJ6ZDZYLWVWd0ZnZnBKbWs4amRON1BhOW5uX3NSM1BvUzZ2YU1qR09DQXdRTGJDQkgzT3Q3S0VWbDB1NDFINTZScDlOSzNNNnhtdE9KczZoVXF5SjB4Nlh4Sl9n?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yY01Dc21zMnh0SXRuamtWZ0REcG9iQWttQm5ZSW9IODBEclkxTjd4UlhLQXdBaXhwamdQeEtnLXFoZkRWa2hNUDltSEY3UkFIMXM4LW0xWk9CdGt4Yi0zYWFORG5WRmpiVDI2VzNWYw?oc=5"
+    },
+    {
+      "cat": "expo",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-28",
+      "title": "泡泡玛特：正探索LABUBU动画可能性，下个乐园在选址阶段",
+      "text": "泡泡玛特：正探索LABUBU动画可能性，下个乐园在选址阶段",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sajYxLTZrM21mVnBaZGIzTHdjc1FNT3NLR241ZEJwY2YtZHhLb1Q3OXlZZUo5Zmh4c290ckdwbUp6b3FqUnhzbEFLVWI5dnh3ek9vQ2N1a1hlaWNVRzRSX3B5aElUMXRhN0Vmd1ljVklJRjZ2S0E?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-28",
+      "title": "段永平浮亏18亿还要买！“塑料茅台”labubu暴跌，泡泡玛特Q3营收腰斩 | 消费锐见",
+      "text": "段永平浮亏18亿还要买！“塑料茅台”labubu暴跌，泡泡玛特Q3营收腰斩 | 消费锐见",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4RVVBNmhoaWlPREhYZnZMMnptcjlYNndOQlJFdVc2YWtwUjJzT3RmQjJYV0w3UVhVT3NKSU9NQk53c2NLdVA2RDBJcHI1ZTgxSkttVk1R?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-28",
+      "title": "泡泡玛特季度销售额下降50%，拉布布热度减退 - Financial Times Chinese",
+      "text": "泡泡玛特季度销售额下降50%，拉布布热度减退 - Financial Times Chinese",
+      "source": "Financial Times Chinese",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aRUtteUlJOTF0c1N2dUJJSVhYNUhLVTRDczJyblBocUhCd0p5cW85S0E5S1NleWJYZ3g3SFdBbWJWUzZ4QklRR3N1Ry1LQk93TUpV?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-28",
+      "title": "泡泡玛特三季报“暴雷”，但符合“最悲观预期”，华尔街怎么看？",
+      "text": "泡泡玛特三季报“暴雷”，但符合“最悲观预期”，华尔街怎么看？",
+      "source": "华尔街见闻",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44OU9jdWFWQWpNbDZFdC00YlVESTlmZnRFWUlaNElPLXZoSndXQU8zZjJsUGpkN29Wa29NSmZCUnZxMkNhS3NOQzhudUVFMEtRVmhJ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-28",
+      "title": "泡泡玛特最新财报公布：2026年第三季度整体收益同比下滑45%—50%",
+      "text": "泡泡玛特最新财报公布：2026年第三季度整体收益同比下滑45%—50%",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfeFRwMGtQQUV5eUdDVHNEYUtlVUlFd3g1bTZkbWd3SzZERm5kc3ZrR21LWWx5cURLeU9VMHo2VU55STJGWjJQZVVySUxnYUhrWU9tdVBxVjVyY0syT3NuSWJIc2tpak1QWEs2aUlSdVg0UFhqRFdxdQ?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-28",
+      "title": "从“卖货”到“造梦”：王宁如何让泡泡玛特完成从产品品牌到文化符号的跃升？",
+      "text": "从“卖货”到“造梦”：王宁如何让泡泡玛特完成从产品品牌到文化符号的跃升？",
+      "source": "news.tom.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NeXlSbm9rM3NYeGo3SkYwWXAtWXhpS1c2Uk0zT1Q0aTRiWGx0ZE9nYUo5X2xLVm5nTVFoYTZXdmN1Sm82TUdlN3c4R1ZVZlIyTDlMSXpB?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "overseas",
+      "d": "2026-10-27",
+      "title": "泡泡玛特Q3整体收益同比下降45%-50%，美洲最深降75%，海外市场全面承压 | 财报见闻",
+      "text": "泡泡玛特Q3整体收益同比下降45%-50%，美洲最深降75%，海外市场全面承压 | 财报见闻",
+      "source": "华尔街见闻",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QdFVSSVRyRDk1bFByUnY1ZkotVHJQWkRNc216ejNpQ2I2Nl9SYzd4VW9RUF8yV3JxcUwxaE40YUZuZV93V3dDNGRRVFRLcWtUX2Rr?oc=5"
+    },
+    {
+      "cat": "other",
+      "lead": false,
+      "region": "china",
+      "d": "2026-10-27",
+      "title": "三季度收入近乎腰斩，泡泡玛特把增长预期押给回头客",
+      "text": "三季度收入近乎腰斩，泡泡玛特把增长预期押给回头客",
+      "source": "华尔街见闻",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qNDJxVndnTWFfT3FpRkpwb19BV1JWclJYWThXeC1NckFZYzl6cWlRakJnY3FWbV94Y0hkT2JxSlpqdXVzRHJVeVBTQ2xzOUYyRTFZ?oc=5"
     }
   ]
 }
